@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for MailHub, the Mac mail app.</description>
     <language>en</language>
     <item>
+      <title>Version 0.6.1</title>
+      <pubDate>Tue, 01 Dec 2026 10:30:33 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h1>MailHub 0.6.1</h1>
+<p>Keeps you signed in after the update, and two more fixes from a tester's feedback.</p>
+<h2>Sign-ins</h2>
+<ul><li><strong>Updating to 0.6.0 signed you out of every account.</strong> 0.6.0 was published without the permission that lets MailHub read the sign-ins it keeps in your keychain (the ones it shares with your iPhone), so after the update every account asked you to sign in again. 0.6.1 has the permission back. If you signed in again on 0.6.0, MailHub keeps that newer sign-in, so you don't need to sign in a second time. If you skipped 0.6.0, your sign-ins carry over as before. Sign-in sharing with your iPhone works again.</li></ul>
+<h2>From a tester's feedback</h2>
+<ul><li><strong>Unread mail stands out in the dark theme.</strong> In the list, read mail is now grey and unread mail is white and bold on a lighter row, on the Mac and the iPhone. The light theme is unchanged.</li><li><strong>One &quot;--&quot; line above your signature.</strong> When your signature already starts with its own &quot;--&quot; line, MailHub no longer adds a second one. Emails you started before the update keep what they have.</li></ul>]]></description>
+      <enclosure url="https://github.com/Bhargavareddy007/mailhub/releases/download/v0.6.1/MailHub-0.6.1.zip" length="27747037" type="application/octet-stream" sparkle:edSignature="x9UzIORG7I3x52z+Bg2dYQ0XtsXETVx0HL737AtbHRFcPncZxiA1JyztT2EEIG604ejPXQ8E0O8PuykEOv7VBg=="></enclosure>
+    </item>
+    <item>
       <title>Version 0.6.0</title>
       <pubDate>Sun, 29 Nov 2026 11:10:51 +0000</pubDate>
       <sparkle:version>21</sparkle:version>
@@ -50,6 +64,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AVQv7KRzJsfjv2aH0W/9PKNEq8II+nw+J3JZMTuqfl5E3NnLX31tuiwq7ciwwW/biTZzHbzUJfB3WghvfdUuAw==
-length: 17410
+edSignature: M2WDfXf+0Hj4evFSfI1F8SkVECnle0CLq+OGWUHqm+85qlDB1UchTDqE9F9UmpjgzYTd4s1AGzV46rDDEdxICQ==
+length: 19198
 -->
