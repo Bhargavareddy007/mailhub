@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for MailHub, the Mac mail app.</description>
     <language>en</language>
     <item>
+      <title>Version 0.6.2</title>
+      <pubDate>Tue, 01 Dec 2026 12:38:32 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h1>MailHub 0.6.2</h1>
+<p>Tag people with @ in your emails, and photos of the people you write with show up sooner.</p>
+<h2>From a tester's feedback</h2>
+<ul><li><strong>Tag people with @.</strong> In the text of an email, type @ (or +) and the start of a name: MailHub shows the people your From account knows, as in the To field. Pick one with Enter, Tab or a click, and MailHub puts a link with their name in your text and adds them to To, unless they are already in To, Cc or Bcc. Deleting the tag later leaves them in To, as in Gmail. Works in new emails, replies and forwards, on the Mac and the iPhone. It is on from the start; turn it off in Settings, MailHub (on the iPhone: Settings, General, MailHub extras).</li><li><strong>Photos of the people you write with.</strong> When MailHub finds no photo for someone, it looks again the next day instead of a week later, so people Google adds to your contacts after you write to them get their photo sooner. When Google's photo list can't be read, MailHub tries again within the hour. Tip: with Settings, General, &quot;Share suggestions across accounts&quot; on, a photo found in one of your accounts shows in all of them.</li></ul>]]></description>
+      <enclosure url="https://github.com/Bhargavareddy007/mailhub/releases/download/v0.6.2/MailHub-0.6.2.zip" length="27757748" type="application/octet-stream" sparkle:edSignature="7qGJ8v7/9jVrUMeonbaR7UXmcUxfIuMb9lUPG/zV11qkBU0j2uKPpL2T4KTf9bNsXUp2CKwm9RRWKugU+DAnDA=="></enclosure>
+    </item>
+    <item>
       <title>Version 0.6.1</title>
       <pubDate>Tue, 01 Dec 2026 10:30:33 +0000</pubDate>
       <sparkle:version>22</sparkle:version>
@@ -64,6 +76,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M2WDfXf+0Hj4evFSfI1F8SkVECnle0CLq+OGWUHqm+85qlDB1UchTDqE9F9UmpjgzYTd4s1AGzV46rDDEdxICQ==
-length: 19198
+edSignature: Xy9nzoYdPPFhDrYro3XYpt1d7K7tNGQbbdAWu++1+sY1nNFfoxvcNv5q7orXZE94K/mtg9L266uGR90XeLr9BA==
+length: 21016
 -->
