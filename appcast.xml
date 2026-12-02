@@ -7,6 +7,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for MailHub, the Mac mail app.</description>
     <language>en</language>
     <item>
+      <title>Version 0.6.3</title>
+      <pubDate>Wed, 02 Dec 2026 12:19:54 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h1>MailHub 0.6.3</h1>
+<p>Misspelled words are underlined while you write, as in Gmail.</p>
+<h2>From a tester's feedback</h2>
+<ul><li><strong>Spelling.</strong> In the text of an email, the subject and your signature, a misspelled word gets a red underline as you type. Right-click it for suggestions. Turn it off or on in Edit, Spelling and Grammar, &quot;Check Spelling While Typing&quot;; the same menu has grammar checking and automatic correction, which start off so names and addresses are never changed while you type. The Mac checks spelling on the Mac itself; nothing is sent anywhere. (The iPhone app already underlines misspelled words, following the iPhone's own Keyboard setting &quot;Check Spelling&quot;.)</li></ul>]]></description>
+      <enclosure url="https://github.com/Bhargavareddy007/mailhub/releases/download/v0.6.3/MailHub-0.6.3.zip" length="27760016" type="application/octet-stream" sparkle:edSignature="t2rjH33CJRoY98h5VIn8HI+jnuCKsehkvqQ3WGRSSvVhLikU9te869TNDeueiafYT69Ogdh3Aoi7CwTRxSHaBg=="></enclosure>
+    </item>
+    <item>
       <title>Version 0.6.2</title>
       <pubDate>Tue, 01 Dec 2026 12:38:32 +0000</pubDate>
       <sparkle:version>23</sparkle:version>
@@ -76,6 +88,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Xy9nzoYdPPFhDrYro3XYpt1d7K7tNGQbbdAWu++1+sY1nNFfoxvcNv5q7orXZE94K/mtg9L266uGR90XeLr9BA==
-length: 21016
+edSignature: KrdwB8xk41oaqmiZrl00bwup0a2OnXaKvkb/bBkTdv+TvqniBUivc9teXL+FGIyVW8Xpw7NrDjsP488Eh49lDQ==
+length: 22376
 -->
