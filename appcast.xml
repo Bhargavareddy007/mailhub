@@ -7,6 +7,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for MailHub, the Mac mail app.</description>
     <language>en</language>
     <item>
+      <title>Version 0.7.1</title>
+      <pubDate>Thu, 03 Dec 2026 19:18:18 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h1>MailHub 0.7.1</h1>
+<p>Window previews show your mail, and quitting after a translation or a rewrite no longer reports a crash.</p>
+<h2>From a tester's feedback</h2>
+<ul><li><strong>Window previews.</strong> In Mission Control, App Exposé and app switchers, MailHub's window was black where other apps show their window. The Mac's web engine stops drawing a window that is covered, minimised or in another Space (a full-screen MailHub has a Space of its own), and can drop what it drew when memory is short. Now, while the window cannot be seen, it shows a picture of your mail, taken as the window was hidden and refreshed every minute, so new mail appears in the preview too. The picture is kept in memory only, inside MailHub's own window, and is never written anywhere. It goes as soon as the window can be seen again.</li></ul>
+<h2>Fixed</h2>
+<ul><li><strong>Quitting after Translate or Rewrite.</strong> Quitting MailHub within five minutes of a translation or a rewrite could end with &quot;MailHub quit unexpectedly&quot;. Nothing was lost (your mail was already saved), but the message was wrong. The on-device model is now put away before MailHub quits.</li></ul>]]></description>
+      <enclosure url="https://github.com/Bhargavareddy007/mailhub/releases/download/v0.7.1/MailHub-0.7.1.zip" length="28007992" type="application/octet-stream" sparkle:edSignature="MAVf6C0+vaURzPkIJJU+S4bdOyHztj6e0YL+5TQEi5ihyB1my1frQ86XptqEOZf55dwHYUAGq2bUWc/9bwAHBg=="></enclosure>
+    </item>
+    <item>
       <title>Version 0.7.0</title>
       <pubDate>Thu, 03 Dec 2026 11:15:24 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
@@ -104,6 +118,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: uNmaKRovjeXKOVuQyz3SNjs9FU1mYS3onov00/6dGibiBgqy64KIWwTJXDLg1m4D0yAEbgJ/9e+8tycvAHyyBg==
-length: 24914
+edSignature: NzdG2AOx0+25ZZiLMaa1FToSUNHnjchg8+guOHgIKGfBQPexsUAntsCrgHvK9k1Jbs/FDXDIR/xvNdPWWn62Cw==
+length: 26721
 -->
