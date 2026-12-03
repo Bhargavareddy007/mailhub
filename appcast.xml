@@ -7,6 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for MailHub, the Mac mail app.</description>
     <language>en</language>
     <item>
+      <title>Version 0.7.0</title>
+      <pubDate>Thu, 03 Dec 2026 11:15:24 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h1>MailHub 0.7.0</h1>
+<p>Rewrite and translate what you write, on your Mac, and misspelled words are underlined as you type.</p>
+<h2>New</h2>
+<ul><li><strong>Rewrite and translate drafts (Mac).</strong> Select a sentence in an email you are writing, or nothing for your whole message, then click Rewrite in the compose toolbar or right-click the text. Choose:</li><li>Proofread (spelling and grammar only) or Polish (clearer, same meaning)</li><li>Formal, Friendly, Confident or Diplomatic</li><li>Shorter, Expand notes into an email, or Key points</li><li>To English or To Greek</li><li>Custom (type your own instruction, for example &quot;more urgent&quot;), or Suggest subject</li></ul>
+<p>You see the new text first and choose Replace, Try again, Copy or Cancel; Cmd+Z undoes a Replace. Only your own words change: your signature, the earlier mail you are replying to, @-tags and links stay exactly as they are, and so do your greeting and amounts with their VAT wording. MailHub never sends anything by itself.</p>
+<p>It runs on the Mac with the language model MailHub already downloads for translation, so your text never leaves the Mac. Turn it on in Settings, MailHub, &quot;Rewrite and translate drafts&quot; (it starts off). Diplomatic and Expand notes into an email are English only for now; on Greek text they are greyed out. Always read the new text before sending: the model is small enough to run on a laptop and can make mistakes, especially in Greek.</p>
+<h2>From a tester's feedback</h2>
+<ul><li><strong>Spelling</strong> (also in 0.6.3). In the text of an email, the subject and your signature, a misspelled word gets a red underline as you type. Right-click it for suggestions. Turn it off or on in Edit, Spelling and Grammar, &quot;Check Spelling While Typing&quot;; grammar checking and automatic correction start off, so names and addresses are never changed while you type.</li></ul>]]></description>
+      <enclosure url="https://github.com/Bhargavareddy007/mailhub/releases/download/v0.7.0/MailHub-0.7.0.zip" length="27994266" type="application/octet-stream" sparkle:edSignature="JpYS1Ii8bqiFS9yIl0SBw0zzKMabgPMhwNZLNiUqAGApxqhU9D0SzWMB1ZOQk9ikIbhiGzpjlsChNX+pEZpBAA=="></enclosure>
+    </item>
+    <item>
       <title>Version 0.6.3</title>
       <pubDate>Wed, 02 Dec 2026 12:19:54 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
@@ -88,6 +104,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KrdwB8xk41oaqmiZrl00bwup0a2OnXaKvkb/bBkTdv+TvqniBUivc9teXL+FGIyVW8Xpw7NrDjsP488Eh49lDQ==
-length: 22376
+edSignature: uNmaKRovjeXKOVuQyz3SNjs9FU1mYS3onov00/6dGibiBgqy64KIWwTJXDLg1m4D0yAEbgJ/9e+8tycvAHyyBg==
+length: 24914
 -->
